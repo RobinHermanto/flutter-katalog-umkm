@@ -1,17 +1,18 @@
-# katalog_umkm
+# Flutter UMKM Product Catalog (`katalog_umkm`)
 
-A new Flutter project.
+A Flutter coursework application developed for **Mobile Programming 2** (August 2026) demonstrating a two-column UMKM product catalog using `GridView.builder`.
 
-## Getting Started
+## Highlights
+- Two-column product grid layout built with `GridView.builder` (`crossAxisCount: 2`)
+- Structured product data model and basic item selection interaction
+- Configured with the `http` package in `pubspec.yaml` for API integration readiness
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter & Dart
+- `http` package (configured in `pubspec.yaml`)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+```bash
+flutter pub get
+flutter run
+```
